@@ -1,2 +1,4 @@
 # desh-studio
-Révélé votre talent 🎧🎙. Create by Deshka-Beat
+Libère ta créativité. Révèle ton talent. Crée ta musique🎧🎙️.
+
+Created by Deshka-Beat
